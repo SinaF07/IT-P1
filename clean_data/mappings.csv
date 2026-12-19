@@ -1,0 +1,652 @@
+kind,state,wrong,correct,method
+category,,esporte lazer,esporte_lazer,separator
+category,,beleza saude,beleza_saude,separator
+category,,cama mesa banho,cama_mesa_banho,separator
+category,,moveis decoracao,moveis_decoracao,separator
+category,,utilidades domesticas,utilidades_domesticas,separator
+category,,relogios presentes,relogios_presentes,separator
+category,,informatica acessorios,informatica_acessorios,separator
+category,,ferramentas jardim,ferramentas_jardim,separator
+category,,consoles games,consoles_games,separator
+category,,fashion bolsas e acessorios,fashion_bolsas_e_acessorios,separator
+category,,cool stuff,cool_stuff,separator
+category,,construcao ferramentas construcao,construcao_ferramentas_construcao,separator
+category,,pet shop,pet_shop,separator
+category,,cama_mea_banho,cama_mesa_banho,similarity
+category,,automtivo,automotivo,similarity
+category,,utiliades_domesticas,utilidades_domesticas,similarity
+category,,moveis escritorio,moveis_escritorio,separator
+category,,moveis_decoacao,moveis_decoracao,similarity
+category,,perfumria,perfumaria,similarity
+category,,casa construcao,casa_construcao,separator
+category,,instrumentos musicais,instrumentos_musicais,separator
+category,,alimentos bebidas,alimentos_bebidas,separator
+category,,espote_lazer,esporte_lazer,similarity
+category,,moveis_decoraco,moveis_decoracao,similarity
+category,,esporte_lazr,esporte_lazer,similarity
+category,,caa_mesa_banho,cama_mesa_banho,similarity
+category,,moveis sala,moveis_sala,separator
+category,,perumaria,perfumaria,similarity
+category,,papearia,papelaria,similarity
+category,,bees,bebes,similarity
+category,,moveisdecoracao,moveis_decoracao,similarity
+category,,ppelaria,papelaria,similarity
+category,,belza_saude,beleza_saude,similarity
+category,,esport_lazer,esporte_lazer,similarity
+category,,cam_mesa_banho,cama_mesa_banho,similarity
+category,,cama_msa_banho,cama_mesa_banho,similarity
+category,,livros tecnicos,livros_tecnicos,separator
+category,,bebs,bebes,similarity
+category,,perfumara,perfumaria,similarity
+category,,fashion calcados,fashion_calcados,separator
+category,,moveis_decorcao,moveis_decoracao,similarity
+category,,automotio,automotivo,similarity
+category,,cama_mes_banho,cama_mesa_banho,similarity
+category,,movis_decoracao,moveis_decoracao,similarity
+category,,informatica_acessoros,informatica_acessorios,similarity
+category,,esporte_lzer,esporte_lazer,similarity
+category,,beleza_aude,beleza_saude,similarity
+category,,climaizacao,climatizacao,similarity
+category,,bleza_saude,beleza_saude,similarity
+category,,autmotivo,automotivo,similarity
+category,,binquedos,brinquedos,similarity
+category,,relogis_presentes,relogios_presentes,similarity
+category,,moveis_dcoracao,moveis_decoracao,similarity
+category,,construcao ferramentas seguranca,construcao_ferramentas_seguranca,separator
+category,,brinqueds,brinquedos,similarity
+category,,mveis_decoracao,moveis_decoracao,similarity
+category,,casa conforto,casa_conforto,separator
+category,,paelaria,papelaria,similarity
+category,,pe_shop,pet_shop,similarity
+category,,ferramentas_jarim,ferramentas_jardim,similarity
+category,,cama_esa_banho,cama_mesa_banho,similarity
+category,,esorte_lazer,esporte_lazer,similarity
+category,,utilidades_domsticas,utilidades_domesticas,similarity
+category,,cama_mesa_anho,cama_mesa_banho,similarity
+category,,construcao ferramentas jardim,construcao_ferramentas_jardim,separator
+category,,eetrodomesticos,eletrodomesticos,similarity
+category,,beleza_sade,beleza_saude,similarity
+category,,brinqudos,brinquedos,similarity
+category,,briquedos,brinquedos,similarity
+category,,cama_mesa_bnho,cama_mesa_banho,similarity
+category,,cama_mesabanho,cama_mesa_banho,similarity
+category,,uilidades_domesticas,utilidades_domesticas,similarity
+category,,utilidades_domestcas,utilidades_domesticas,similarity
+category,,utilidades_omesticas,utilidades_domesticas,similarity
+category,,autootivo,automotivo,similarity
+category,,atomotivo,automotivo,similarity
+category,,esporte_laer,esporte_lazer,similarity
+category,,climatizaco,climatizacao,similarity
+category,,utiidades_domesticas,utilidades_domesticas,similarity
+category,,belea_saude,beleza_saude,similarity
+category,,market_plce,market_place,similarity
+category,,eletrdomesticos,eletrodomesticos,similarity
+category,,teefonia_fixa,telefonia_fixa,similarity
+category,,telefnia,telefonia,similarity
+category,,casa_onforto,casa_conforto,similarity
+category,,informatic_acessorios,informatica_acessorios,similarity
+category,,informatica_acessoios,informatica_acessorios,similarity
+category,,sinalizacao e seguranca,sinalizacao_e_seguranca,separator
+category,,musca,musica,similarity
+category,,utilidades doesticas,utilidades_domesticas,similarity
+category,,informatia_acessorios,informatica_acessorios,similarity
+category,,informatica_aessorios,informatica_acessorios,similarity
+category,,construcaoferramentas_ferramentas,construcao_ferramentas_ferramentas,similarity
+category,,ferramentas_jrdim,ferramentas_jardim,similarity
+category,,livros_interesse_geal,livros_interesse_geral,similarity
+category,,livros importados,livros_importados,separator
+category,,agro industria e comercio,agro_industria_e_comercio,separator
+category,,utilidadesdomesticas,utilidades_domesticas,similarity
+category,,brnquedos,brinquedos,similarity
+category,,utlidades_domesticas,utilidades_domesticas,similarity
+category,,eltrodomesticos,eletrodomesticos,similarity
+category,,fashion blsas e acessorios,fashion_bolsas_e_acessorios,similarity
+category,,telefona,telefonia,similarity
+category,,livro_tecnicos,livros_tecnicos,similarity
+category,,fshion_bolsas_e_acessorios,fashion_bolsas_e_acessorios,similarity
+category,,cama_mesa_bano,cama_mesa_banho,similarity
+category,,fashon_roupa_feminina,fashion_roupa_feminina,similarity
+category,,malas_acessoris,malas_acessorios,similarity
+category,,malas_aessorios,malas_acessorios,similarity
+category,,eetronicos,eletronicos,similarity
+category,,relogios_prsentes,relogios_presentes,similarity
+category,,esorte lazer,esporte_lazer,similarity
+category,,auomotivo,automotivo,similarity
+category,,utiliddes_domesticas,utilidades_domesticas,similarity
+category,,eletroomesticos,eletrodomesticos,similarity
+category,,market place,market_place,separator
+category,,cool_suff,cool_stuff,similarity
+category,,utilidades_domestias,utilidades_domesticas,similarity
+category,,eleronicos,eletronicos,similarity
+category,,iformatica_acessorios,informatica_acessorios,similarity
+category,,beleza_sude,beleza_saude,similarity
+category,,telefoia,telefonia,similarity
+category,,papelria,papelaria,similarity
+category,,casaconstrucao,casa_construcao,similarity
+category,,pefumaria,perfumaria,similarity
+category,,relogios_presetes,relogios_presentes,similarity
+category,,perfuaria,perfumaria,similarity
+category,,ferrmentas_jardim,ferramentas_jardim,similarity
+category,,fasion_bolsas_e_acessorios,fashion_bolsas_e_acessorios,similarity
+category,,instrumenos_musicais,instrumentos_musicais,similarity
+category,,teleonia,telefonia,similarity
+category,,ferramenas_jardim,ferramentas_jardim,similarity
+category,,fashion_bolsas_e_acessrios,fashion_bolsas_e_acessorios,similarity
+category,,construcaoferramentas_seguranca,construcao_ferramentas_seguranca,similarity
+category,,espore_lazer,esporte_lazer,similarity
+category,,relogios_presenes,relogios_presentes,similarity
+category,,beidas,bebidas,similarity
+category,,fashionbolsas_e_acessorios,fashion_bolsas_e_acessorios,similarity
+category,,moeis_decoracao,moveis_decoracao,similarity
+category,,utildades_domesticas,utilidades_domesticas,similarity
+category,,automotvo,automotivo,similarity
+category,,ferramentas_jadim,ferramentas_jardim,similarity
+category,,construao_ferramentas_construcao,construcao_ferramentas_construcao,similarity
+category,,moveis_escriorio,moveis_escritorio,similarity
+category,,eletrodomestcos,eletrodomesticos,similarity
+category,,infrmatica_acessorios,informatica_acessorios,similarity
+category,,fahion_roupa_masculina,fashion_roupa_masculina,similarity
+category,,eletroicos,eletronicos,similarity
+category,,pet_sop,pet_shop,similarity
+category,,fashion_esorte,fashion_esporte,similarity
+category,,camamesa_banho,cama_mesa_banho,similarity
+category,,construcao ferramentas iluminacao,construcao_ferramentas_iluminacao,separator
+category,,informatca_acessorios,informatica_acessorios,similarity
+category,,informaica_acessorios,informatica_acessorios,similarity
+category,,moveis_decracao,moveis_decoracao,similarity
+category,,esportelazer,esporte_lazer,similarity
+category,,informatica_acesorios,informatica_acessorios,similarity
+category,,fashion_bosas_e_acessorios,fashion_bolsas_e_acessorios,similarity
+category,,snalizacao_e_seguranca,sinalizacao_e_seguranca,similarity
+category,,constrcao_ferramentas_ferramentas,construcao_ferramentas_ferramentas,similarity
+category,,moveis cozinha area de servico jantar e jardim,moveis_cozinha_area_de_servico_jantar_e_jardim,separator
+category,,ferramenta_jardim,ferramentas_jardim,similarity
+category,,pet_shp,pet_shop,similarity
+category,,csa_construcao,casa_construcao,similarity
+category,,eletrodmesticos,eletrodomesticos,similarity
+category,,moveis_decoraao,moveis_decoracao,similarity
+category,,fashion_bolsas_e_acssorios,fashion_bolsas_e_acessorios,similarity
+category,,esprte_lazer,esporte_lazer,similarity
+category,,tlefonia,telefonia,similarity
+category,,casa_onstrucao,casa_construcao,similarity
+category,,malas acessorios,malas_acessorios,separator
+category,,rlogios_presentes,relogios_presentes,similarity
+category,,cosoles_games,consoles_games,similarity
+category,,construcao_ferramentas_constrcao,construcao_ferramentas_construcao,similarity
+category,,construcao_ferramntas_jardim,construcao_ferramentas_jardim,similarity
+category,,moveis_deoracao,moveis_decoracao,similarity
+category,,dvds blu ray,dvds_blu_ray,separator
+category,,brinqedos,brinquedos,similarity
+category,,feramentas_jardim,ferramentas_jardim,similarity
+category,,petshop,pet_shop,similarity
+category,,cma_mesa_banho,cama_mesa_banho,similarity
+category,,eleroportateis,eletroportateis,similarity
+category,,eporte_lazer,esporte_lazer,similarity
+category,,eletroporateis,eletroportateis,similarity
+category,,malas_acssorios,malas_acessorios,similarity
+category,,relogios_presntes,relogios_presentes,similarity
+category,,ferraentas_jardim,ferramentas_jardim,similarity
+category,,alimentos_bebias,alimentos_bebidas,similarity
+category,,coo_stuff,cool_stuff,similarity
+category,,industria comercio e negocios,industria_comercio_e_negocios,separator
+category,,consoes_games,consoles_games,similarity
+category,,artigos de natal,artigos_de_natal,separator
+category,,utilidades_domesicas,utilidades_domesticas,similarity
+category,,col_stuff,cool_stuff,similarity
+category,,informtica_acessorios,informatica_acessorios,similarity
+category,,fashion_bolsase_acessorios,fashion_bolsas_e_acessorios,similarity
+category,,informatica_acssorios,informatica_acessorios,similarity
+category,,automoivo,automotivo,similarity
+category,,fashion_blsas_e_acessorios,fashion_bolsas_e_acessorios,similarity
+city,SP,indaiatua,indaiatuba,similarity=0.947
+city,SC,capvari de baixo,capivari de baixo,similarity=0.97
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,SC,blumnau,blumenau,similarity=0.933
+city,ES,vitoia,vitoria,similarity=0.923
+city,RS,poto alegre,porto alegre,similarity=0.957
+city,PE,jaboatao dos gurarapes,jaboatao dos guararapes,similarity=0.978
+city,SP,sao pulo,sao paulo,similarity=0.941
+city,SC,salt veloso,salto veloso,similarity=0.957
+city,MG,montesclaros,montes claros,similarity=0.96
+city,SP,regitro,registro,similarity=0.933
+city,SP,fraca,franca,similarity=0.909
+city,SP,didema,diadema,similarity=0.923
+city,SC,florianoolis,florianopolis,similarity=0.96
+city,SP,itapecerica d serra,itapecerica da serra,similarity=0.974
+city,RJ,sao pdro da aldeia,sao pedro da aldeia,similarity=0.973
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,SP,paia grande,praia grande,similarity=0.957
+city,MG,novalima,nova lima,similarity=0.941
+city,SP,cmpinas,campinas,similarity=0.933
+city,MG,belo hrizonte,belo horizonte,similarity=0.963
+city,RJ,volta rdonda,volta redonda,similarity=0.96
+city,RJ,duque de caias,duque de caxias,similarity=0.966
+city,MG,urucana,urucania,similarity=0.933
+city,SP,sao brnardo do campo,sao bernardo do campo,similarity=0.976
+city,SP,so paulo,sao paulo,similarity=0.941
+city,RJ,rio das stras,rio das ostras,similarity=0.963
+city,SP,saopaulo,sao paulo,similarity=0.941
+city,PR,catro,castro,similarity=0.909
+city,PR,sao jose dos pinais,sao jose dos pinhais,similarity=0.974
+city,SP,guaratinueta,guaratingueta,similarity=0.96
+city,MG,lvras,lavras,similarity=0.909
+city,RJ,casimiro de abru,casimiro de abreu,similarity=0.97
+city,SP,sao jose do rio reto,sao jose do rio preto,similarity=0.976
+city,GO,apaecida de goiania,aparecida de goiania,similarity=0.974
+city,SP,santa barbara d oeste,santa barbara d'oeste,similarity=0.952
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,SP,mogi as cruzes,mogi das cruzes,similarity=0.966
+city,SP,sao crlos,sao carlos,similarity=0.947
+city,PE,caruau,caruaru,similarity=0.923
+city,RJ,bom esus do itabapoana,bom jesus do itabapoana,similarity=0.978
+city,RN,natl,natal,similarity=0.889
+city,MG,aiuroca,aiuruoca,similarity=0.933
+city,SP,mairpora,mairipora,similarity=0.941
+city,PR,curitia,curitiba,similarity=0.933
+city,SC,sagao,sangao,similarity=0.909
+city,MG,captira,caputira,similarity=0.933
+city,GO,santa rita do arguaia,santa rita do araguaia,similarity=0.977
+city,PB,joao pssoa,joao pessoa,similarity=0.952
+city,SP,osaso,osasco,similarity=0.909
+city,RS,lajeao,lajeado,similarity=0.923
+city,PR,marmleiro,marmeleiro,similarity=0.947
+city,RJ,mesquia,mesquita,similarity=0.933
+city,CE,fotaleza,fortaleza,similarity=0.941
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,SP,capinas,campinas,similarity=0.933
+city,BA,salvdor,salvador,similarity=0.933
+city,BA,feia de santana,feira de santana,similarity=0.968
+city,SP,taubae,taubate,similarity=0.923
+city,SP,sao palo,sao paulo,similarity=0.941
+city,PI,teesina,teresina,similarity=0.933
+city,DF,brailia,brasilia,similarity=0.933
+city,MG,belohorizonte,belo horizonte,similarity=0.963
+city,SC,blumeau,blumenau,similarity=0.933
+city,PR,quatro baras,quatro barras,similarity=0.96
+city,RS,cxias do sul,caxias do sul,similarity=0.96
+city,DF,basilia,brasilia,similarity=0.933
+city,SP,pindaonhangaba,pindamonhangaba,similarity=0.966
+city,SP,cajru,cajuru,similarity=0.909
+city,AP,maapa,macapa,similarity=0.909
+city,RJ,rio de janeio,rio de janeiro,similarity=0.963
+city,RJ,nova igucu,nova iguacu,similarity=0.952
+city,RS,peltas,pelotas,similarity=0.923
+city,MG,sao joao del ri,sao joao del rei,similarity=0.968
+city,DF,basilia,brasilia,similarity=0.933
+city,MT,chaada dos guimaraes,chapada dos guimaraes,similarity=0.976
+city,SP,ararquara,araraquara,similarity=0.947
+city,SC,bluenau,blumenau,similarity=0.933
+city,CE,frtaleza,fortaleza,similarity=0.941
+city,SP,sao pauo,sao paulo,similarity=0.941
+city,SP,sao bernardodo campo,sao bernardo do campo,similarity=0.976
+city,RS,gavatai,gravatai,similarity=0.933
+city,SP,sa carlos,sao carlos,similarity=0.947
+city,RS,santo anelo,santo angelo,similarity=0.957
+city,MG,soledade de inas,soledade de minas,similarity=0.97
+city,MG,conceicao dos uros,conceicao dos ouros,similarity=0.973
+city,MG,uberlania,uberlandia,similarity=0.947
+city,SP,sao palo,sao paulo,similarity=0.941
+city,RJ,rio e janeiro,rio de janeiro,similarity=0.963
+city,SP,caraicuiba,carapicuiba,similarity=0.952
+city,ES,criacica,cariacica,similarity=0.941
+city,DF,basilia,brasilia,similarity=0.933
+city,RJ,so goncalo,sao goncalo,similarity=0.952
+city,RS,cruz ata,cruz alta,similarity=0.941
+city,RS,plotas,pelotas,similarity=0.923
+city,SP,cota,cotia,similarity=0.889
+city,MG,sant luzia,santa luzia,similarity=0.952
+city,RJ,rio de jneiro,rio de janeiro,similarity=0.963
+city,RJ,rio dejaneiro,rio de janeiro,similarity=0.963
+city,PR,uniao da vitoia,uniao da vitoria,similarity=0.968
+city,DF,braslia,brasilia,similarity=0.933
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,RN,natl,natal,similarity=0.889
+city,SP,ribeira pires,ribeirao pires,similarity=0.963
+city,GO,goania,goiania,similarity=0.923
+city,RS,plotas,pelotas,similarity=0.923
+city,SP,frnca,franca,similarity=0.909
+city,BA,ileus,ilheus,similarity=0.909
+city,MG,belo horiznte,belo horizonte,similarity=0.963
+city,SP,cieiras,caieiras,similarity=0.933
+city,RS,porto alere,porto alegre,similarity=0.957
+city,MG,gaxupe,guaxupe,similarity=0.923
+city,MG,tres corcoes,tres coracoes,similarity=0.96
+city,PE,recfe,recife,similarity=0.909
+city,MG,crvelo,curvelo,similarity=0.923
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,SP,sao benardo do campo,sao bernardo do campo,similarity=0.976
+city,RJ,rio de aneiro,rio de janeiro,similarity=0.963
+city,SP,ribeiro preto,ribeirao preto,similarity=0.963
+city,SP,maao,matao,similarity=0.889
+city,SP,baruri,barueri,similarity=0.923
+city,PB,fri martinho,frei martinho,similarity=0.96
+city,SP,piacicaba,piracicaba,similarity=0.947
+city,SP,sata barbara d'oeste,santa barbara d'oeste,similarity=0.976
+city,SP,aaras,araras,similarity=0.909
+city,SC,barra elha,barra velha,similarity=0.952
+city,SP,sao palo,sao paulo,similarity=0.941
+city,SP,sao palo,sao paulo,similarity=0.941
+city,MG,belo horizote,belo horizonte,similarity=0.963
+city,SP,santa barbara d oeste,santa barbara d'oeste,similarity=0.952
+city,MG,lavas,lavras,similarity=0.909
+city,MG,ibirie,ibirite,similarity=0.923
+city,SP,so paulo,sao paulo,similarity=0.941
+city,MG,bel horizonte,belo horizonte,similarity=0.963
+city,SP,mogi-mirim,mogi mirim,similarity=0.9
+city,PA,belm,belem,similarity=0.889
+city,RJ,rio dejaneiro,rio de janeiro,similarity=0.963
+city,BA,salador,salvador,similarity=0.933
+city,GO,nropolis,neropolis,similarity=0.941
+city,RJ,duqe de caxias,duque de caxias,similarity=0.966
+city,PB,joao essoa,joao pessoa,similarity=0.952
+city,ES,vil velha,vila velha,similarity=0.947
+city,MG,luminaris,luminarias,similarity=0.947
+city,GO,goinia,goiania,similarity=0.923
+city,PR,curitba,curitiba,similarity=0.933
+city,SP,taubte,taubate,similarity=0.923
+city,GO,itmbiara,itumbiara,similarity=0.941
+city,MG,juiz e fora,juiz de fora,similarity=0.957
+city,DF,brailia,brasilia,similarity=0.933
+city,RS,porto legre,porto alegre,similarity=0.957
+city,SP,saopaulo,sao paulo,similarity=0.941
+city,GO,cidade ocidentl,cidade ocidental,similarity=0.968
+city,SP,caminas,campinas,similarity=0.933
+city,BA,dias d avila,dias d'avila,similarity=0.917
+city,SC,chapco,chapeco,similarity=0.923
+city,RJ,itagui,itaguai,similarity=0.923
+city,SP,soroaba,sorocaba,similarity=0.933
+city,RJ,rio d janeiro,rio de janeiro,similarity=0.963
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,SP,praia grane,praia grande,similarity=0.957
+city,MG,ouro verde de mins,ouro verde de minas,similarity=0.973
+city,RJ,pariba do sul,paraiba do sul,similarity=0.963
+city,RJ,rio de janero,rio de janeiro,similarity=0.963
+city,RS,saoleopoldo,sao leopoldo,similarity=0.957
+city,PA,beem,belem,similarity=0.889
+city,PR,lodrina,londrina,similarity=0.933
+city,SP,gurulhos,guarulhos,similarity=0.941
+city,SP,jndiai,jundiai,similarity=0.923
+city,BA,salvaor,salvador,similarity=0.933
+city,SP,sao jose dos camos,sao jose dos campos,similarity=0.973
+city,SP,cnha,cunha,similarity=0.889
+city,SP,cerqilho,cerquilho,similarity=0.941
+city,SP,itaququecetuba,itaquaquecetuba,similarity=0.966
+city,RJ,sao francisco de itabapana,sao francisco de itabapoana,similarity=0.981
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,SP,itpeva,itupeva,similarity=0.923
+city,PR,ponta grssa,ponta grossa,similarity=0.957
+city,DF,brailia,brasilia,similarity=0.933
+city,MG,babui,bambui,similarity=0.909
+city,RJ,rio de janero,rio de janeiro,similarity=0.963
+city,PR,curiiba,curitiba,similarity=0.933
+city,RJ,rio de janero,rio de janeiro,similarity=0.963
+city,RJ,rio de janeio,rio de janeiro,similarity=0.963
+city,SP,praia grade,praia grande,similarity=0.957
+city,RJ,mesuita,mesquita,similarity=0.933
+city,SP,so paulo,sao paulo,similarity=0.941
+city,BA,ibitra,ibitira,similarity=0.923
+city,ES,vila elha,vila velha,similarity=0.947
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,TO,praa norte,praia norte,similarity=0.952
+city,SP,tarua,taruma,similarity=0.909
+city,ES,barr de sao francisco,barra de sao francisco,similarity=0.977
+city,RJ,rio de aneiro,rio de janeiro,similarity=0.963
+city,PR,sao jorge do oeste,sao jorge d'oeste,similarity=0.914
+city,RJ,resede,resende,similarity=0.923
+city,SC,xaim,xaxim,similarity=0.889
+city,SP,birgui,birigui,similarity=0.923
+city,SP,sants,santos,similarity=0.909
+city,PR,londa,loanda,similarity=0.909
+city,MG,beo horizonte,belo horizonte,similarity=0.963
+city,SP,sao siao,sao simao,similarity=0.941
+city,ES,sera,serra,similarity=0.889
+city,SP,luizinia,luiziania,similarity=0.941
+city,SC,sa jose,sao jose,similarity=0.933
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,CE,fortaeza,fortaleza,similarity=0.941
+city,SP,indaatuba,indaiatuba,similarity=0.947
+city,PE,grvata,gravata,similarity=0.923
+city,MG,vepasiano,vespasiano,similarity=0.947
+city,MT,rndonopolis,rondonopolis,similarity=0.957
+city,SP,so paulo,sao paulo,similarity=0.941
+city,SP,sao palo,sao paulo,similarity=0.941
+city,RJ,belfor roxo,belford roxo,similarity=0.957
+city,SP,sao palo,sao paulo,similarity=0.941
+city,SP,campias,campinas,similarity=0.933
+city,MG,blo horizonte,belo horizonte,similarity=0.963
+city,ES,vtoria,vitoria,similarity=0.923
+city,SP,sao pauo,sao paulo,similarity=0.941
+city,MG,belo horzonte,belo horizonte,similarity=0.963
+city,SP,itpira,itapira,similarity=0.923
+city,SP,santabarbara d'oeste,santa barbara d'oeste,similarity=0.976
+city,MS,mirnda,miranda,similarity=0.923
+city,RS,cxias do sul,caxias do sul,similarity=0.96
+city,CE,itapage,itapaje,similarity=0.857
+city,SP,fanca,franca,similarity=0.909
+city,SP,frnca,franca,similarity=0.909
+city,RS,porto aegre,porto alegre,similarity=0.957
+city,RJ,rio d janeiro,rio de janeiro,similarity=0.963
+city,GO,uuacu,uruacu,similarity=0.909
+city,CE,fortaeza,fortaleza,similarity=0.941
+city,MG,belo hoizonte,belo horizonte,similarity=0.963
+city,RJ,ro de janeiro,rio de janeiro,similarity=0.963
+city,MG,jiz de fora,juiz de fora,similarity=0.957
+city,RJ,riode janeiro,rio de janeiro,similarity=0.963
+city,SP,didema,diadema,similarity=0.923
+city,SP,santo anre,santo andre,similarity=0.952
+city,PA,beem,belem,similarity=0.889
+city,PR,mainga,maringa,similarity=0.923
+city,SC,sao joe,sao jose,similarity=0.933
+city,BA,das d'avila,dias d'avila,similarity=0.957
+city,SP,lmeira,limeira,similarity=0.923
+city,SP,so paulo,sao paulo,similarity=0.941
+city,SP,carapcuiba,carapicuiba,similarity=0.952
+city,DF,braslia,brasilia,similarity=0.933
+city,BA,irce,irece,similarity=0.889
+city,SC,palhca,palhoca,similarity=0.923
+city,SP,sao bernard do campo,sao bernardo do campo,similarity=0.976
+city,RJ,rio de jneiro,rio de janeiro,similarity=0.963
+city,SP,guaulhos,guarulhos,similarity=0.941
+city,SP,limera,limeira,similarity=0.923
+city,RS,so sepe,sao sepe,similarity=0.933
+city,MG,juiz de fra,juiz de fora,similarity=0.957
+city,GO,goinia,goiania,similarity=0.923
+city,MG,belo hoizonte,belo horizonte,similarity=0.963
+city,SP,sao pulo,sao paulo,similarity=0.941
+city,SP,sorcaba,sorocaba,similarity=0.933
+city,RJ,teresopols,teresopolis,similarity=0.952
+city,MG,coomandel,coromandel,similarity=0.947
+city,SP,ittiba,itatiba,similarity=0.923
+city,SP,lorna,lorena,similarity=0.909
+city,MG,beo horizonte,belo horizonte,similarity=0.963
+city,RS,poto alegre,porto alegre,similarity=0.957
+city,MG,praa,prata,similarity=0.889
+city,SP,itaquaqecetuba,itaquaquecetuba,similarity=0.966
+city,PA,beem,belem,similarity=0.889
+city,RJ,mcae,macae,similarity=0.889
+city,RJ,rio e janeiro,rio de janeiro,similarity=0.963
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,SP,santana e parnaiba,santana de parnaiba,similarity=0.973
+city,SP,sanos,santos,similarity=0.909
+city,SP,bareri,barueri,similarity=0.923
+city,RS,cruz ata,cruz alta,similarity=0.941
+city,MS,campo rande,campo grande,similarity=0.957
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,SP,ribeirao preo,ribeirao preto,similarity=0.963
+city,SP,prassununga,pirassununga,similarity=0.957
+city,PE,recie,recife,similarity=0.909
+city,MS,bataipora,bataypora,similarity=0.889
+city,ES,catelo,castelo,similarity=0.923
+city,SP,cdral,cedral,similarity=0.909
+city,MG,ubeaba,uberaba,similarity=0.923
+city,MG,barbcena,barbacena,similarity=0.941
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,MG,sete lagos,sete lagoas,similarity=0.952
+city,SP,brtas,brotas,similarity=0.909
+city,SP,pircicaba,piracicaba,similarity=0.947
+city,RJ,capos dos goytacazes,campos dos goytacazes,similarity=0.976
+city,SC,itporanga,ituporanga,similarity=0.947
+city,SP,taboao d serra,taboao da serra,similarity=0.966
+city,AL,macio,maceio,similarity=0.909
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,BA,valeca,valenca,similarity=0.923
+city,SP,sants,santos,similarity=0.909
+city,MT,rodonopolis,rondonopolis,similarity=0.957
+city,MG,bomrepouso,bom repouso,similarity=0.952
+city,CE,fortalea,fortaleza,similarity=0.941
+city,MT,lucas do rioverde,lucas do rio verde,similarity=0.971
+city,SP,santa barbara d oeste,santa barbara d'oeste,similarity=0.952
+city,SP,caminas,campinas,similarity=0.933
+city,SP,sao bernardo do cmpo,sao bernardo do campo,similarity=0.976
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,MG,nauque,nanuque,similarity=0.923
+city,MG,belo horionte,belo horizonte,similarity=0.963
+city,SP,osaso,osasco,similarity=0.909
+city,PR,adira,andira,similarity=0.909
+city,SP,sa carlos,sao carlos,similarity=0.947
+city,RJ,nova igucu,nova iguacu,similarity=0.952
+city,SP,sao brnardo do campo,sao bernardo do campo,similarity=0.976
+city,SP,franco a rocha,franco da rocha,similarity=0.966
+city,SP,so paulo,sao paulo,similarity=0.941
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,SC,florianopois,florianopolis,similarity=0.96
+city,GO,ro verde,rio verde,similarity=0.941
+city,MG,santa margaria,santa margarida,similarity=0.966
+city,RJ,ri de janeiro,rio de janeiro,similarity=0.963
+city,SP,sao palo,sao paulo,similarity=0.941
+city,MG,laras,lavras,similarity=0.909
+city,SP,didema,diadema,similarity=0.923
+city,SP,osaco,osasco,similarity=0.909
+city,SP,campnas,campinas,similarity=0.933
+city,RJ,ro de janeiro,rio de janeiro,similarity=0.963
+city,DF,brailia,brasilia,similarity=0.933
+city,PR,rlandia,rolandia,similarity=0.933
+city,SP,jundai,jundiai,similarity=0.923
+city,PI,parniba,parnaiba,similarity=0.933
+city,MG,uberba,uberaba,similarity=0.923
+city,SC,ipumiri,ipumirim,similarity=0.933
+city,RJ,sao joao de merii,sao joao de meriti,similarity=0.971
+city,SP,sao pauo,sao paulo,similarity=0.941
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,SP,jaguaiuna,jaguariuna,similarity=0.947
+city,RJ,mrica,marica,similarity=0.909
+city,GO,novo gma,novo gama,similarity=0.941
+city,SP,sao palo,sao paulo,similarity=0.941
+city,PB,campin grande,campina grande,similarity=0.963
+city,SP,sao pulo,sao paulo,similarity=0.941
+city,SP,so paulo,sao paulo,similarity=0.941
+city,RJ,ro de janeiro,rio de janeiro,similarity=0.963
+city,SP,so paulo,sao paulo,similarity=0.941
+city,MG,ouro brnco,ouro branco,similarity=0.952
+city,AL,maceo,maceio,similarity=0.909
+city,GO,goiana,goiania,similarity=0.923
+city,RJ,ri de janeiro,rio de janeiro,similarity=0.963
+city,SC,apina,apiuna,similarity=0.909
+city,SP,cuatao,cubatao,similarity=0.923
+city,GO,giania,goiania,similarity=0.923
+city,RS,motenegro,montenegro,similarity=0.947
+city,PR,pona grossa,ponta grossa,similarity=0.957
+city,DF,brailia,brasilia,similarity=0.933
+city,RJ,ri de janeiro,rio de janeiro,similarity=0.963
+city,MA,bacbal,bacabal,similarity=0.923
+city,RJ,rio de jneiro,rio de janeiro,similarity=0.963
+city,SP,ribeirao prto,ribeirao preto,similarity=0.963
+city,RJ,rio de janeio,rio de janeiro,similarity=0.963
+city,MG,juiz e fora,juiz de fora,similarity=0.957
+city,SP,frana,franca,similarity=0.909
+city,ES,cchoeiro de itapemirim,cachoeiro de itapemirim,similarity=0.978
+city,SP,sao pauo,sao paulo,similarity=0.941
+city,DF,brsilia,brasilia,similarity=0.933
+city,SP,saopaulo,sao paulo,similarity=0.941
+city,RJ,cardoso moeira,cardoso moreira,similarity=0.966
+city,RJ,riode janeiro,rio de janeiro,similarity=0.963
+city,SP,ossco,osasco,similarity=0.909
+city,SP,atibaa,atibaia,similarity=0.923
+city,RJ,sumidouo,sumidouro,similarity=0.941
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,RJ,rio de jneiro,rio de janeiro,similarity=0.963
+city,SP,suzno,suzano,similarity=0.909
+city,RJ,riode janeiro,rio de janeiro,similarity=0.963
+city,RJ,rio de jneiro,rio de janeiro,similarity=0.963
+city,RJ,ro de janeiro,rio de janeiro,similarity=0.963
+city,SP,sao pulo,sao paulo,similarity=0.941
+city,SP,diadma,diadema,similarity=0.923
+city,RJ,nitroi,niteroi,similarity=0.923
+city,BA,arraial d ajuda,arraial d'ajuda,similarity=0.933
+city,SP,soocaba,sorocaba,similarity=0.933
+city,SP,sao pulo,sao paulo,similarity=0.941
+city,SP,jundii,jundiai,similarity=0.923
+city,SP,sao pulo,sao paulo,similarity=0.941
+city,SP,sa paulo,sao paulo,similarity=0.941
+city,SP,so paulo,sao paulo,similarity=0.941
+city,RJ,rio de jaeiro,rio de janeiro,similarity=0.963
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,RJ,duue de caxias,duque de caxias,similarity=0.966
+city,RS,esmealda,esmeralda,similarity=0.941
+city,MT,lucasdo rio verde,lucas do rio verde,similarity=0.971
+city,SC,blmenau,blumenau,similarity=0.933
+city,RS,gravati,gravatai,similarity=0.933
+city,GO,itagari,itaguari,similarity=0.933
+city,SP,baruri,barueri,similarity=0.923
+city,BA,castro ales,castro alves,similarity=0.957
+city,SP,osaso,osasco,similarity=0.909
+city,ES,cachoeiro d itapemirim,cachoeiro de itapemirim,similarity=0.978
+city,SP,santa barbara d oeste,santa barbara d'oeste,similarity=0.952
+city,SP,sao aulo,sao paulo,similarity=0.941
+city,SP,sao pulo,sao paulo,similarity=0.941
+city,MG,belo horizont,belo horizonte,similarity=0.963
+city,SP,cmpinas,campinas,similarity=0.933
+city,SP,mogi das cruzes / sp,mogi das cruzes,similarity=0.857
+city,SP,ibtinga,ibitinga,similarity=0.933
+city,SP,sao bernardo do campo - sp,sao bernardo do campo,similarity=0.894
+city,SP,guarua,guaruja,similarity=0.923
+city,SP,grca,garca,similarity=0.889
+city,PR,paincandu,paicandu,similarity=0.941
+city,PR,sao jose dos pinhas,sao jose dos pinhais,similarity=0.974
+city,SP,olipia,olimpia,similarity=0.923
+city,SP,ribeirao pretp,ribeirao preto,similarity=0.929
+city,SP,coia,cotia,similarity=0.889
+city,MG,uberlania,uberlandia,similarity=0.947
+city,SP,pircicaba,piracicaba,similarity=0.947
+city,SP,so carlos,sao carlos,similarity=0.947
+city,SP,mogi das cruses,mogi das cruzes,similarity=0.933
+city,PR,mariga,maringa,similarity=0.923
+city,RJ,riode janeiro,rio de janeiro,similarity=0.963
+city,SP,embu guacu,embu-guacu,similarity=0.9
+city,SP,ribeao preto,ribeirao preto,similarity=0.923
+city,SP,baru,bauru,similarity=0.889
+city,SP,santa barbara d oeste,santa barbara d'oeste,similarity=0.952
+city,SP,sando andre,santo andre,similarity=0.909
+city,RO,ji parana,ji-parana,similarity=0.889
+city,PR,lodrina,londrina,similarity=0.933
+city,SC,sao miguel d'oeste,sao miguel do oeste,similarity=0.919
+city,CE,juzeiro do norte,juazeiro do norte,similarity=0.97
+city,SP,sao jose do rio pret,sao jose do rio preto,similarity=0.976
+city,SP,sao paulop,sao paulo,similarity=0.947
+city,SP,auriflama/sp,auriflama,similarity=0.857
+city,SC,joinvlle,joinville,similarity=0.941
+city,SP,sao pauo,sao paulo,similarity=0.941
+city,SP,sao palo,sao paulo,similarity=0.941
+city,MG,ribeirao das neves - sp,ribeirao das neves,similarity=0.878
+city,SP,sao palo,sao paulo,similarity=0.941
+city,SP,sao jose do rio preto - sp,sao jose do rio preto,similarity=0.894
+city,SP,garulhos,guarulhos,similarity=0.941
+city,SP,s jose do rio preto,sao jose do rio preto,similarity=0.95
+city,SC,garoaba,garopaba,similarity=0.933
+city,SP,tete,tiete,similarity=0.889
+city,SP,tabao da serra,taboao da serra,similarity=0.966
+city,PR,cascavael,cascavel,similarity=0.941
+city,SP,sao paluo,sao paulo,similarity=0.889
+city,SC,floranopolis,florianopolis,similarity=0.96
+city,SP,portoferreira,porto ferreira,similarity=0.963
+city,SP,ao bernardo do campo,sao bernardo do campo,similarity=0.976
+city,SP,sao bernardo do capo,sao bernardo do campo,similarity=0.976
+city,SP,ibitina,ibitinga,similarity=0.933
+city,RJ,rio de aneiro,rio de janeiro,similarity=0.963
+city,SP,sao sebastiao da grama/sp,sao sebastiao da grama,similarity=0.936
+city,SP,scao jose do rio pardo,sao jose do rio pardo,similarity=0.977
+city,RJ,angra dos reis rj,angra dos reis,similarity=0.903
+city,RS,novo hambugo,novo hamburgo,similarity=0.96
+city,SP,robeirao preto,ribeirao preto,similarity=0.929
+city,SP,sao paulo sp,sao paulo,similarity=0.857
+city,SC,balenario camboriu,balneario camboriu,similarity=0.944
